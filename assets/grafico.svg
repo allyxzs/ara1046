@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360">
+<rect width="100%" height="100%" fill="#06202b"/>
+<text x="56" y="42" fill="#ecfeff" font-family="sans-serif" font-size="20" font-weight="bold">ARA 1046 — Risk points by scenario (fixed examples)</text>
+<text x="56" y="97" fill="#e0fbff" font-family="sans-serif" font-size="16">tap, routine</text><rect x="300" y="76" width="0" height="24" rx="12" fill="#22d3ee"/><text x="312" y="97" fill="#a5f3fc" font-family="sans-serif" font-size="14">0 pts</text>
+<text x="56" y="155" fill="#e0fbff" font-family="sans-serif" font-size="16">tap, after outage</text><rect x="300" y="134" width="100" height="24" rx="12" fill="#22d3ee"/><text x="412" y="155" fill="#a5f3fc" font-family="sans-serif" font-size="14">20 pts</text>
+<text x="56" y="213" fill="#e0fbff" font-family="sans-serif" font-size="16">well, cloudy</text><rect x="300" y="192" width="200" height="24" rx="12" fill="#fbbf24"/><text x="512" y="213" fill="#a5f3fc" font-family="sans-serif" font-size="14">40 pts</text>
+<text x="56" y="271" fill="#e0fbff" font-family="sans-serif" font-size="16">river, untreated</text><rect x="300" y="250" width="400" height="24" rx="12" fill="#fb7185"/><text x="712" y="271" fill="#a5f3fc" font-family="sans-serif" font-size="14">80 pts</text>
+</svg>
