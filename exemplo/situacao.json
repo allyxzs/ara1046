@@ -1,0 +1,10 @@
+{
+  "source": "tap",
+  "clear": true,
+  "odor_or_taste": false,
+  "after_outage_or_repair": true,
+  "has_filter": true,
+  "stored_hours": 30,
+  "vulnerable_person": false,
+  "official_notice": false
+}
